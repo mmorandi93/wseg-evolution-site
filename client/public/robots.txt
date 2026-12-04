@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Sitemap: https://wseg-evolution-site.vercel.app/sitemap.xml
